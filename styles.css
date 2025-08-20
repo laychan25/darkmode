@@ -1,0 +1,92 @@
+:root{
+    --roxoDestaque:  #9747FF;
+    --roxoHouver: #8233E8;
+    --offWhite: #fff;
+    --grafite: #232323;
+    --fundoDark: #0E1014
+}
+
+.modoEscuro{
+    background-color: var(--grafite);
+
+    .titulo{
+        color: var(--offWhite);
+    }
+    .texto{
+        color: var(--offWhite);
+    }
+    
+}
+.modoClaro{
+    background-color: var(--offWhite);
+
+}
+
+body{
+     background-color: #232323;
+}
+
+
+.cabecalho{
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-around;
+}
+
+.imglogo{
+    width: 200px;
+    height: 34px;
+}
+
+.principal{
+    display: block;
+    align-items: center;
+    text-align: center;
+}
+
+.titulo{
+    font-family: 'Unbounded', sans-serif;
+    font-weight: 500;
+    color: var(--grafite);
+    font-size: 45px;
+}
+
+.negrito{
+    color: var(--roxoDestaque);
+}
+
+.texto{
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+}
+
+.botao{
+    justify-content: center;
+    background-color:  var(--roxoDestaque);
+    width: 334px;
+    height: 66px;
+    border-radius: 36px;
+    border: none;
+   color: var(--offWhite);
+    font-size: 24px;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+   
+}
+
+.botao:hover{
+    background-color: var(--roxoHouver);
+}
+
+.imgCel{
+    width: 550px;
+    height: 300px;
+}
+
+.iconeLua{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    background-color: var(--grafite);
+}
+
